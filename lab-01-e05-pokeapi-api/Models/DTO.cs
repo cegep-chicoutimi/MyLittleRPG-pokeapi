@@ -73,4 +73,27 @@
             return resultat;
         }
     }
+
+    public class MonstreDTO
+    {
+        public int MonsterId { get; set;}
+        public string Name { get; set; } = "";
+        public int Hp { get; set; } 
+        public int Strenght { get; set; }
+        public int Defense { get; set; }
+        public int Xp { get; set; }
+        public string SpriteUrl { get; set; } = "";
+        public string Type1 { get; set; } = "";
+        public string? Type2 { get; set; }
+    }
+
+    public class InstanceMonstreDTO
+    {
+        public int MonsterId { get; set; }
+        public int PosX { get; set; }
+        public int PosY { get; set; }
+        public int Level { get; set; }
+        public int MaxHp { get; set; }
+        public int ActualHp { get; set; }
+    }
 }
