@@ -38,9 +38,6 @@ public class PersonnagesController : ControllerBase
 
             if (personnage != null && personnage.UtilisateurId.IdUtilisateur == idUser)
             {
-                //string persoEnJeu = JsonConvert.SerializeObject(personnage);
-                //HttpContext.Session.SetString("SessionPersonnageEnJeu", persoEnJeu);
-                personnage.UtilisateurId = new Utilisateur();
                 return personnage.ToDTO();
             }
             return NoContent();

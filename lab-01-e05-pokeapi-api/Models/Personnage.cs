@@ -91,7 +91,7 @@ namespace lab_01_e05_pokeapi_api.Models
         }
 
         public Personnage() { }
-        public Personnage(string _nom, Utilisateur user) 
+        public Personnage(string _nom, Utilisateur _user) 
         {
             Nom = _nom;
             Niveau = 1;
@@ -99,9 +99,9 @@ namespace lab_01_e05_pokeapi_api.Models
             PointsDeVie = 10;
             Force = 5;
             Defense = 5;
-            PositionX = 1;
-            PositionY = 1;
-            UtilisateurId = user;
+            PositionX = 10;
+            PositionY = 10;
+            UtilisateurId = _user;
             DateCreation = DateTime.UtcNow;
         }
 

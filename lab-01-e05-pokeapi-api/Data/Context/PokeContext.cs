@@ -21,6 +21,7 @@ namespace lab_01_e05_pokeapi_api.Data.Context
             try
             {
                 modelBuilder.Entity<Tuile>().HasKey(t => new { t.PositionX, t.PositionY });
+                modelBuilder.Entity<Tuile>().HasData(new Tuile(10, 10, 5, "../assets/Ville.png", true));
                 StreamReader sr = new StreamReader("../pokemons.json");
 
                 string line = sr.ReadToEnd();
